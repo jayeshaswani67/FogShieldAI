@@ -117,11 +117,6 @@ cd frontend
 npm install
 ```
 
-Create a `.env` file:
-
-```env
-VITE_API_URL=http://localhost:8000/weather
-```
 
 Replace this URL with your deployed API Gateway endpoint when deploying.
 
