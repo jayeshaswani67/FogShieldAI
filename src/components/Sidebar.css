@@ -1,0 +1,145 @@
+
+.fog-sidebar {
+  width: 245px;
+  min-width: 245px;
+  height: 100vh;
+  position: sticky;
+  top: 0;
+  display: flex;
+  flex-direction: column;
+  background: #ffffff;
+  border-right: 1px solid #e9edf2;
+  padding: 23px 15px;
+  z-index: 100;
+}
+
+.sidebar-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 5px 30px;
+}
+
+.sidebar-logo {
+  width: 39px;
+  height: 39px;
+  display: grid;
+  place-items: center;
+  background: #eaf8f2;
+  color: #079669;
+  border-radius: 11px;
+}
+
+.sidebar-brand-text h2 {
+  margin: 0;
+  color: #172536;
+  font-size: 17px;
+  font-weight: 750;
+}
+
+.sidebar-brand-text span {
+  font-size: 8px;
+  letter-spacing: 1px;
+  color: #94a0ae;
+  font-weight: 700;
+}
+
+.sidebar-collapse {
+  margin-left: auto;
+  border: 0;
+  background: transparent;
+  color: #9aa6b4;
+  cursor: pointer;
+}
+
+.sidebar-section-label {
+  color: #a0aab7;
+  font-size: 9px;
+  font-weight: 750;
+  letter-spacing: 1.1px;
+  padding: 0 12px;
+  margin-bottom: 12px;
+}
+
+.sidebar-navigation {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.sidebar-nav-link {
+  min-height: 43px;
+  padding: 0 12px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  border-radius: 8px;
+  color: #758397;
+  font-size: 12px;
+  font-weight: 550;
+  transition: all 0.2s ease;
+}
+
+.sidebar-nav-link:hover {
+  background: #f5f9f7;
+  color: #079669;
+}
+
+.sidebar-nav-link.active {
+  color: #07865f;
+  background: #eaf8f2;
+  font-weight: 700;
+}
+
+.sidebar-bottom {
+  margin-top: auto;
+}
+
+.sidebar-status {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 20px 2px 14px;
+  padding: 13px 10px;
+  border: 1px solid #e8f0eb;
+  background: #f8fcf9;
+  border-radius: 9px;
+}
+
+.status-indicator {
+  width: 8px;
+  height: 8px;
+  background: #079669;
+  border-radius: 50%;
+  box-shadow: 0 0 0 4px #e0f4e9;
+}
+
+.sidebar-status div {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.sidebar-status strong {
+  font-size: 10px;
+  color: #334457;
+}
+
+.sidebar-status small {
+  font-size: 9px;
+  color: #91a0ad;
+}
+
+.sidebar-version {
+  text-align: center;
+  color: #a6afba;
+  font-size: 9px;
+}
+
+@media (max-width: 760px) {
+  .fog-sidebar {
+    width: 205px;
+    min-width: 205px;
+  }
+}

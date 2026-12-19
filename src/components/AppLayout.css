@@ -1,0 +1,80 @@
+
+.fog-app-layout {
+  display: flex;
+  min-height: 100vh;
+  background: #f7f9fc;
+}
+
+.fog-main-area {
+  flex: 1;
+  min-width: 0;
+}
+
+.fog-topbar {
+  height: 69px;
+  background: #fff;
+  border-bottom: 1px solid #e9edf2;
+  padding: 0 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.topbar-label {
+  font-size: 10px;
+  letter-spacing: 1px;
+  color: #8a98a8;
+  font-weight: 700;
+}
+
+.topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+}
+
+.topbar-icon-button {
+  border: 0;
+  background: transparent;
+  color: #758397;
+  cursor: pointer;
+}
+
+.topbar-divider {
+  height: 27px;
+  width: 1px;
+  background: #e9edf2;
+}
+
+.topbar-user {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #079669;
+}
+
+.topbar-user div {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.topbar-user strong {
+  font-size: 10px;
+  color: #344457;
+}
+
+.topbar-user small {
+  font-size: 9px;
+  color: #95a1ae;
+}
+
+.fog-page-content {
+  min-width: 0;
+}
+
+@media (max-width: 760px) {
+  .fog-topbar {
+    padding: 0 14px;
+  }
+}

@@ -1,0 +1,245 @@
+
+.settings-page {
+  width: 100%;
+  max-width: 1500px;
+  margin: auto;
+  padding: 28px;
+  color: #172536;
+}
+
+.settings-page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 27px;
+}
+
+.settings-page-header .ant-typography {
+  margin-bottom: 5px;
+}
+
+.settings-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+  color: #079669;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.settings-content {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 300px;
+  align-items: start;
+  gap: 20px;
+}
+
+.settings-main-column,
+.settings-side-column {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.settings-card,
+.settings-info-card,
+.settings-reset-card {
+  border: 1px solid #e9edf2;
+  border-radius: 13px;
+  box-shadow: 0 2px 8px rgba(20, 35, 50, 0.025);
+}
+
+.settings-card-heading {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.settings-card-heading h4 {
+  margin: 0 0 4px !important;
+  font-size: 15px;
+}
+
+.settings-card-heading .ant-typography-secondary {
+  font-size: 12px;
+}
+
+.settings-card-icon,
+.settings-info-icon {
+  flex-shrink: 0;
+  width: 43px;
+  height: 43px;
+  display: grid;
+  place-items: center;
+  color: #079669;
+  background: #edf8f3;
+  border-radius: 11px;
+}
+
+.settings-field,
+.settings-toggle-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.settings-field > div,
+.settings-toggle-row > div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.settings-field .ant-typography,
+.settings-toggle-row .ant-typography {
+  font-size: 13px;
+}
+
+.settings-field .ant-typography-secondary,
+.settings-toggle-row .ant-typography-secondary {
+  font-size: 11px;
+}
+
+.settings-toggle-row {
+  min-height: 67px;
+  border-bottom: 1px solid #f0f2f4;
+}
+
+.settings-toggle-row:last-child {
+  border-bottom: none;
+}
+
+.settings-threshold-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.settings-threshold-field {
+  padding: 15px;
+  background: #f8fafc;
+  border: 1px solid #edf0f3;
+  border-radius: 9px;
+}
+
+.settings-threshold-field > .ant-typography {
+  font-size: 12px;
+}
+
+.settings-threshold-info {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  margin-top: 18px;
+  padding: 13px;
+  color: #557466;
+  background: #f0faf6;
+  border: 1px solid #dcefe5;
+  border-radius: 9px;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+.settings-threshold-info svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+  color: #079669;
+}
+
+.settings-info-card h4,
+.settings-reset-card h4 {
+  margin: 15px 0 8px !important;
+  font-size: 15px;
+}
+
+.settings-info-card > .ant-typography-secondary,
+.settings-reset-card > .ant-typography-secondary {
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.settings-info-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px 0;
+  border-bottom: 1px solid #f0f2f4;
+  font-size: 11px;
+}
+
+.settings-info-item:last-child {
+  border-bottom: none;
+}
+
+.settings-info-item span {
+  color: #82909e;
+}
+
+.settings-info-item strong {
+  color: #35485a;
+  text-align: right;
+}
+
+.settings-reset-card > svg {
+  color: #079669;
+}
+
+.settings-bottom-note {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 20px;
+  color: #7d8996;
+  font-size: 11px;
+}
+
+.settings-bottom-note svg {
+  color: #079669;
+}
+
+@media (max-width: 1050px) {
+  .settings-content {
+    grid-template-columns: 1fr;
+  }
+
+  .settings-side-column {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 650px) {
+  .settings-page {
+    padding: 16px;
+  }
+
+  .settings-page-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .settings-page-header > button {
+    width: 100%;
+  }
+
+  .settings-side-column {
+    display: flex;
+  }
+
+  .settings-threshold-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .settings-field {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .settings-toggle-row {
+    gap: 12px;
+  }
+}
